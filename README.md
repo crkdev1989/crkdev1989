@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I’m Craig Kelley (aka crkdev)
 
-<!--
-**crkdev1989/crkdev1989** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Aspiring Backend Developer** transitioning from 22 years in construction management into software development.  
+💻 Currently learning **Python, APIs, and Databases** through [Boot.dev](https://boot.dev).  
+🎯 Goal: To grow into a full-time backend or full-stack developer role, ideally remote, where I can build reliable and scalable applications.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech I’m Learning
+- Python  
+- Git & GitHub  
+- SQL Databases (PostgreSQL, MySQL)  
+- REST APIs  
+- Data Structures & Algorithms  
+
+---
+
+## 📂 Projects
+*Coming soon!*  
+Right now I’m focusing on Boot.dev lessons and practice scripts. I’ll be uploading projects here as I build them — check back soon for updates.  
+
+---
+
+## 🌐 Connect with Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/craig-kelley-9122ab388/)  
+- 📧 [craig@crkdev.com](mailto:craig@crkdev.com)  
+- 🌍 [crkdev.com](https://crkdev.com)  
+
+---
+
+⭐ *Follow along as I document my journey from construction to coding.*  
